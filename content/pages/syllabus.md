@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: ''
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -46,7 +44,7 @@ The main textbooks for the class are:
 
 Shillington, Kevin. _History of Africa_. 3{{< sup "rd" >}} ed. Palgrave Macmillan, 2012. ISBN: 9780230308473. 
 
-Worger, William H., Nancy L. Clark, and Edward A. Alpers. _Africa and the West: A Documentary History, Volume Two: From Colonialism to Independence, 1875 to the Present_. 2{{< sup "nd" >}} ed. Oxford University Press, 2010. ISBN: 9780195373134. \[Preview with [Google Books](https://books.google.com/books?id=8TXRCwAAQBAJ&pg=PAfrontcover#v=onepage&q&f=false)\]
+Worger, William H., Nancy L. Clark, and Edward A. Alpers. _Africa and the West: A Documentary History, Volume Two: From Colonialism to Independence, 1875 to the Present_. 2{{< sup "nd" >}} ed. Oxford University Press, 2010. ISBN: 9780195373134. \[Preview with {{% resource_link "4c0daf38-de30-4491-aaa5-249c026261eb" "Google Books" %}}\]
 
 In addition, we will read articles and book chapters that are available from other souces. These can be found in the {{% resource_link e5599ea8-ba7a-684b-48f4-0ed73f874498 "Readings" %}} section.
 
@@ -61,11 +59,11 @@ Writing is essential. Here is roughly speaking how I will evaluate ALL your writ
 
 _Writing Help_
 
-MIT’s [Writing and Communication Center](https://cmsw.mit.edu/writing-and-communication-center/) offers MIT students free one-on-one advice on all types of academic, creative, and professional writing and about all aspects of oral presentations. The center’s website also lists online [resources for writers](https://cmsw.mit.edu/writing-and-communication-center/resources/writers/) on topics like “Understanding an Assignment” and “Avoiding Plagiarism.”
+MIT’s {{% resource_link "925da85f-3729-48c8-a9f1-7e1eafd0a2d7" "Writing and Communication Center" %}} offers MIT students free one-on-one advice on all types of academic, creative, and professional writing and about all aspects of oral presentations. The center’s website also lists online {{% resource_link "f9a82698-de36-41b2-aff2-a6dec9f9c70b" "resources for writers" %}} on topics like “Understanding an Assignment” and “Avoiding Plagiarism.”
 
 _Plagiarism_
 
-[Academic Integrity at MIT: A Handbook for Students](http://integrity.mit.edu/handbook/what-plagiarism) defines plagiarism in the following manner: 
+{{% resource_link "5b79db7b-4183-43fb-9928-41bce09c8ce3" "Academic Integrity at MIT: A Handbook for Students" %}} defines plagiarism in the following manner: 
 
 “Plagiarism occurs when you use another’s words, ideas, assertions, data, or figures and do not acknowledge that you have done so.
 
@@ -76,7 +74,7 @@ If you use the words, ideas, or phrasing of another person or from published mat
 
 If you use charts, graphs, data sets, or numerical information obtained from another person or from published material, you must also cite the source.
 
-You must always acknowledge your sources by citing them. In this way, you have the right to use another’s creative output by giving that person credit for the work s/he has done.” For more details, see [Academic Integrity at MIT: A Handbook for Students](http://integrity.mit.edu/).
+You must always acknowledge your sources by citing them. In this way, you have the right to use another’s creative output by giving that person credit for the work s/he has done.” For more details, see {{% resource_link "f8a06dd8-00f6-465f-9947-8bc39f78bcbf" "Academic Integrity at MIT: A Handbook for Students" %}}.
 
 Grading
 -------

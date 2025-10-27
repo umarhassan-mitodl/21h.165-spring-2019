@@ -28,17 +28,17 @@ Introduction: Representations of Africa and of Africans
 
 *Reading*
 
-Wainaina, Binyavanga. “[How to Write about Africa](https://granta.com/how-to-write-about-africa/).” *Granta* 92, May 2019. 
+Wainaina, Binyavanga. “{{% resource_link "acd874e2-5b47-4e3b-a238-e14f6fc86ef8" "How to Write about Africa" %}}.” *Granta* 92, May 2019. 
 
 *Video*
 
-“[The Danger of a Single Story | Chimamanda Ngozi Adichie](https://www.youtube.com/watch?v=D9Ihs241zeg).” YouTube.
+“{{% resource_link "a50c8951-59cf-4e16-805f-611b25ef9394" "The Danger of a Single Story | Chimamanda Ngozi Adichie" %}}.” YouTube.
 
-“[African Men. Hollywood Stereotypes. \[Mamahope.org\]](https://www.youtube.com/watch?v=qSElmEmEjb4).” YouTube.
+“{{% resource_link "39551f05-e96c-452b-910c-38b645456fe5" "African Men. Hollywood Stereotypes. [Mamahope.org]" %}}.” YouTube.
 
 *Twitter*
 
-“[#TheAfricaTheMediaNeverShowsYou](https://twitter.com/hashtag/TheAfricaTheMediaNeverShowsYou?src=hash).” 
+“{{% resource_link "5ba4c5f8-00bd-4194-97fc-5b05876f8e9e" "#TheAfricaTheMediaNeverShowsYou" %}}.” 
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part I: An Overview of Africa before the 19**{{< sup "th" >}} **Century**
@@ -94,9 +94,9 @@ Eastern, Central, and Southern Africa to 19{{< sup "th" >}} Century
 
 *Video*
 
-“[The Bible and The Gun Pt.1](https://www.youtube.com/watch?v=zDdBlO3XauA).” YouTube.
+“{{% resource_link "348fd8e5-e16f-4418-b1d9-0a2b10d561c4" "The Bible and The Gun Pt.1" %}}.” YouTube.
 
-“[The African Cake](https://www.youtube.com/watch?v=XV8XsBPEdUI).” YouTube.
+“{{% resource_link "97cc02f1-8665-4fcc-91d6-b9ccfd1e59e2" "The African Cake" %}}.” YouTube.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part III: The Workings of Colonialism**
@@ -114,9 +114,9 @@ An Overview of Colonial Rule
 
 \[S\] Chapter 25: The Second World War and Africa.
 
-\[W\] Chapter 1.5: Frederick Lugard Instructs His Officials on How to Implement Indirect Rule (1913–18). \[Preview with [Google Books](https://books.google.com/books?id=8TXRCwAAQBAJ&pg=PA22=onepage#v=onepage&q&f=false)\]
+\[W\] Chapter 1.5: Frederick Lugard Instructs His Officials on How to Implement Indirect Rule (1913–18). \[Preview with {{% resource_link "60cd6625-34c2-4871-ad4c-84f86c76a6d8" "Google Books" %}}\]
 
-\[W\] Chapter 1.6: The French Practice Direct Rule to Enforce Submission (1908). \[Preview with [Google Books](https://books.google.com/books?id=8TXRCwAAQBAJ&pg=PA26=onepage#v=onepage&q&f=false)\]
+\[W\] Chapter 1.6: The French Practice Direct Rule to Enforce Submission (1908). \[Preview with {{% resource_link "669c617d-d691-44a9-baf3-e83a49d5744d" "Google Books" %}}\]
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 6
@@ -126,7 +126,7 @@ Forced Labor and Taxation
 
 *Readings*
 
-\[W\] Chapter 1.4: Evidence of Colonial Atrocities in the Belgian Congo (1903–5). \[Preview with [Google Books](https://books.google.com/books?id=8TXRCwAAQBAJ&pg=PA13=onepage#v=onepage&q&f=false)\]
+\[W\] Chapter 1.4: Evidence of Colonial Atrocities in the Belgian Congo (1903–5). \[Preview with {{% resource_link "ed9e3c7b-f8f3-41bc-8dc5-5e666eeb7dd7" "Google Books" %}}\]
 
 \[W\] Chapter 2.14: Forced Labor in Portugese Africa (1924).
 
@@ -156,7 +156,7 @@ Capitalism and Segregation in South Africa
 
 *Audio*
 
-“[Mandela: An Audio History](https://www.npr.org/2004/04/26/1851882/mandela-an-audio-history).” National Public Radio. April 29, 2004.
+“{{% resource_link "df65f3ec-fffd-405c-aaf1-7a7e758f8496" "Mandela: An Audio History" %}}.” National Public Radio. April 29, 2004.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part IV: Africans’ Everyday Response to Colonialism**
@@ -168,7 +168,7 @@ Gender and Earlier Forms of Resistance: Aba Riots in Nigeria
 
 *Readings*
 
-Van Allen, Judith. “['Sitting on a Man': Colonialism and the Lost Political Institutions of Igbo Women](https://www.researchgate.net/publication/276939426_Sitting_on_a_Man_Colonialism_and_the_Lost_Political_Institutions_of_Igbo_Women).” *Canadian Journal of African Studies / Revue Canadienne des Études Africaines* 6, no. 2 (1972): 165–81.
+Van Allen, Judith. “{{% resource_link "97b2d76f-b43a-4178-a747-46cedf030d89" "'Sitting on a Man': Colonialism and the Lost Political Institutions of Igbo Women" %}}.” *Canadian Journal of African Studies / Revue Canadienne des Études Africaines* 6, no. 2 (1972): 165–81.
 
 Bastian, Misty L. “'Vultures of the Marketplace': Southeastern Nigerian Women and Discourses of the *Ogu Umunwaayi* (Women's War) of 1929.” Chapter 11 in *Women in African Colonial Histories*. Edited by Jean Allman, Susan Geiger, and Nakanyike Musisi. Indiana University Press, 2002. ISBN: 9780253215079. 
 
@@ -180,9 +180,9 @@ Cultural Resistance: Female Circumcision Controversies in Kenya
 
 *Readings*
 
-Murray, Jocelyn. “[The Church Missionary Society and the 'Female Circumcision' Issue in Kenya 1929–1932](https://www.jstor.org/stable/1594780?seq=1).” *Journal of Religion in Africa* 8, Facs. 2 (1976): 92–104.
+Murray, Jocelyn. “{{% resource_link "4d0296b1-4d23-496f-8758-75023da5e0b2" "The Church Missionary Society and the 'Female Circumcision' Issue in Kenya 1929–1932" %}}.” *Journal of Religion in Africa* 8, Facs. 2 (1976): 92–104.
 
-Thomas, Lynn M. “['*Ngaitana* (I will circumcise myself)': The Gender and Generational Politics of the 1956 Ban on Clitoridectomy in Meru, Kenya](https://www.ncbi.nlm.nih.gov/pubmed/12322506).” *Gender & History* 8, no. 3 (1996): 338–63.
+Thomas, Lynn M. “{{% resource_link "04394412-60a0-404d-b22d-c09e72454b25" "'*Ngaitana* (I will circumcise myself)': The Gender and Generational Politics of the 1956 Ban on Clitoridectomy in Meru, Kenya" %}}.” *Gender & History* 8, no. 3 (1996): 338–63.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 10
@@ -192,9 +192,9 @@ Leisure in Colonial Africa: Football and Flicks in Zanzibar and Zambia
 
 *Readings* 
 
-Fair, Laura. “[Kickin' It: Leisure, Politics and Football in Colonial Zanzibar, 1900s–1950s](https://www.jstor.org/stable/1161443?seq=1).” *Africa* 67, no. 2 (1997): 224–51.
+Fair, Laura. “{{% resource_link "8a67ade0-1f50-49ba-a943-0956b93d807f" "Kickin' It: Leisure, Politics and Football in Colonial Zanzibar, 1900s–1950s" %}}.” *Africa* 67, no. 2 (1997): 224–51.
 
-Burns, James. “[John Wayne on the Zambezi: Cinema, Empire, and the American Western in British Central Africa](https://www.jstor.org/stable/3097368?seq=1).” *International Journal of African Historical Studies* 35, no. 1 (2002): 103-17.
+Burns, James. “{{% resource_link "7ca8be9a-c112-484c-98a1-eb7790dd61f3" "John Wayne on the Zambezi: Cinema, Empire, and the American Western in British Central Africa" %}}.” *International Journal of African Historical Studies* 35, no. 1 (2002): 103-17.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part V: Decolonization**
@@ -206,7 +206,7 @@ Everyday Family Life in Rural Africa: An Example from Western Kenya
 
 *Readings*
 
-Mutongi, Kenda. Excerpts from *Worries of the Heart: Widows, Family, and Community in Kenya*. University of Chicago Press, 2007. ISBN: 9780226554204. \[Preview with [Google Books](https://books.google.com/books?id=k4C5Qd_Z4McC&pg=PAfrontcover#v=onepage&q&f=false)\]
+Mutongi, Kenda. Excerpts from *Worries of the Heart: Widows, Family, and Community in Kenya*. University of Chicago Press, 2007. ISBN: 9780226554204. \[Preview with {{% resource_link "b6303645-afa7-4fbc-8592-e8a622c36340" "Google Books" %}}\]
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 12
@@ -252,9 +252,9 @@ Guerilla Warfare and Decolonization: The Case of Mau Mau
 
 *\*\*Re-read pp. 405–6.\*\**
 
-Berman, Bruce J. “[Nationalism, Ethnicity, and Modernity: The Paradox of Mau Mau](https://www.tandfonline.com/doi/abs/10.1080/00083968.1991.10803888).” *Canadian Journal of African Studies / La Revue Canadienne des Études Africaines* 25, no. 2 (1991): 181–206.
+Berman, Bruce J. “{{% resource_link "435fadeb-1503-4594-8c0a-d1839072d85f" "Nationalism, Ethnicity, and Modernity: The Paradox of Mau Mau" %}}.” *Canadian Journal of African Studies / La Revue Canadienne des Études Africaines* 25, no. 2 (1991): 181–206.
 
-Atieno-Odhiambo, E.S. “[The Production of History in Kenya: The Mau Mau Debate](https://www.tandfonline.com/doi/abs/10.1080/00083968.1991.10803893).” *Canadian Journal of African Studies / La Revue Canadienne des Études Africaines* 25, no. 2 (1991): 300–307.
+Atieno-Odhiambo, E.S. “{{% resource_link "3a4acf28-4a65-4464-9dfd-7d5828d0de45" "The Production of History in Kenya: The Mau Mau Debate" %}}.” *Canadian Journal of African Studies / La Revue Canadienne des Études Africaines* 25, no. 2 (1991): 300–307.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen >}}
 15
@@ -274,9 +274,9 @@ The “End” of Apartheid
 
 *Video*
 
-“[President Nelson Mandela Inauguration Speech May 10, 1994](https://www.youtube.com/watch?v=pJiXu4q__VU).” YouTube.
+“{{% resource_link "12c85e0e-eaa1-44b5-b68f-befa99427cf9" "President Nelson Mandela Inauguration Speech May 10, 1994" %}}.” YouTube.
 
-[*Frontline: The Long Walk of Nelson Mandela*](https://www.pbs.org/wgbh/pages/frontline/shows/mandela/). Directed by Clifford Bestall. Color and Black and White, 111 min. 1999.
+{{% resource_link "d31afbcf-9896-4659-a14e-8fcf3c2d895d" "*Frontline: The Long Walk of Nelson Mandela*" %}}. Directed by Clifford Bestall. Color and Black and White, 111 min. 1999.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part VI: Africa since Independence**
@@ -310,13 +310,13 @@ Crises in the 1990s: The Rwandan Genocide
 
 \[W\] Chapter 8.67: Holding Someone Responsible (2007–8).
 
-Uvin, Peter. “[Reading the Rwandan Genocide](https://www.jstor.org/stable/3186243?seq=1).” *International Studies Review* 3, no. 3 (2001): 75–99.
+Uvin, Peter. “{{% resource_link "37f8faa7-f2e2-4797-9a2d-8725ae335f2c" "Reading the Rwandan Genocide" %}}.” *International Studies Review* 3, no. 3 (2001): 75–99.
 
-Kanyangara, Patrick, Bernard Rimé, Pierre Philippot, et al. “[Collective Rituals, Emotional Climate and Intergroup Perception: Participation in 'Gacaca' Tribunals and Assimilation of the Rwandan Genocide](https://www.researchgate.net/publication/227502642_Collective_Rituals_Emotional_Climate_and_Intergroup_Perception_Participation_in_Gacaca_Tribunals_and_Assimilation_of_the_Rwandan_Genocide).” *Journal of Social Issues* 63, no. 2 (2007): 387–403.
+Kanyangara, Patrick, Bernard Rimé, Pierre Philippot, et al. “{{% resource_link "a6e107f0-4ec6-4ec8-9325-0462682cea0e" "Collective Rituals, Emotional Climate and Intergroup Perception: Participation in 'Gacaca' Tribunals and Assimilation of the Rwandan Genocide" %}}.” *Journal of Social Issues* 63, no. 2 (2007): 387–403.
 
 *Video*
 
-[*Forsaken Cries: The Story of Rwanda*](https://www.imdb.com/title/tt5158098/). Directed by Kathi Lynn Austin and Andrea Torrice. Color, 35 min. 1997.
+{{% resource_link "ad652e95-2383-498d-afe9-6c8c0d333f3c" "*Forsaken Cries: The Story of Rwanda*" %}}. Directed by Kathi Lynn Austin and Andrea Torrice. Color, 35 min. 1997.
 
 *\*\*Please be warned: some of this is violent and disturbing.\*\**
 
@@ -330,9 +330,9 @@ Crises in the 1990s: AIDS
 
 \[W\] Chapter 7.58: Thabo Mbeki on AIDS and Poverty in Africa (2000).
 
-Whiteside, Alan “[Poverty and HIV/AIDS in Africa](https://www.tandfonline.com/doi/abs/10.1080/01436590220126667).” *Third World Quarterly* 23, no. 2 (2002): 313–32.
+Whiteside, Alan “{{% resource_link "da18f88c-16e3-4e4b-ae25-fcf81f99e652" "Poverty and HIV/AIDS in Africa" %}}.” *Third World Quarterly* 23, no. 2 (2002): 313–32.
 
-Susser, Ida, and Zena Stein. [“Culture, Sexuality, and Women's Agency in the Prevention of HIV/AIDS in Southern Africa.” (PDF)](https://ajph.aphapublications.org/doi/pdf/10.2105/AJPH.90.7.1042) *American Journal of Public Health* 90, no. 7 (2000): 1042–48.
+Susser, Ida, and Zena Stein. {{% resource_link "cfaa470d-ce8c-4a39-8a51-ae0ff92bd291" "“Culture, Sexuality, and Women's Agency in the Prevention of HIV/AIDS in Southern Africa.” (PDF)" %}} *American Journal of Public Health* 90, no. 7 (2000): 1042–48.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part VII: African Entrepreneurship and China’s Involvement in Africa**
@@ -344,9 +344,9 @@ Nollywood
 
 *Readings*
 
-Okome, Onookome. “[Nollywood: Spectatorship, Audience and the Sites of Consumption](https://www.postcolonial.org/index.php/pct/article/view/763/425).” *Postcolonial Text* 3, no. 2 (2007).
+Okome, Onookome. “{{% resource_link "80ce379b-6dd7-4532-b125-035467523f17" "Nollywood: Spectatorship, Audience and the Sites of Consumption" %}}.” *Postcolonial Text* 3, no. 2 (2007).
 
-Haynes, Jonathan. “[Nollywood in Lagos, Lagos in Nollywood Films](https://www.jstor.org/stable/27666895?seq=1#metadata_info_tab_contents).” *Africa Today* 54, no. 2 (2007): 131–50.
+Haynes, Jonathan. “{{% resource_link "00bfbb1a-a518-42f9-a653-31881da027a3" "Nollywood in Lagos, Lagos in Nollywood Films" %}}.” *Africa Today* 54, no. 2 (2007): 131–50.
 
 *Video*
 
@@ -360,9 +360,9 @@ Matatus in Kenya
 
 *Readings*
 
-\[M\] “Introduction: Matatu.” \[Preview with [Google Books](https://books.google.com/books?id=kHgkDwAAQBAJ&pg=PA3=onepage#v=onepage&q&f=false)\]
+\[M\] “Introduction: Matatu.” \[Preview with {{% resource_link "99991273-8a1b-41ea-b9f9-477779d8b455" "Google Books" %}}\]
 
-\[M\] Chapter 1: The Only Way to Get There Was on Foot. \[Preview with [Google Books](https://books.google.com/books?id=kHgkDwAAQBAJ&pg=PA16=onepage#v=onepage&q&f=false)\]
+\[M\] Chapter 1: The Only Way to Get There Was on Foot. \[Preview with {{% resource_link "b892ab46-0cab-465b-9e0d-ab1b15a06d49" "Google Books" %}}\]
 
 \[M\] Chapter 2: It Is a Difficult System to Beat. 
 
@@ -376,9 +376,9 @@ China in Africa
 
 *Readings*
 
-Large, Daniel. “[Beyond ‘Dragon in the Bush’: The Study of China-Africa Relations](https://academic.oup.com/afraf/article/107/426/45/51566).” *African Affairs* 107, Issue 426 (2008): 45–61.
+Large, Daniel. “{{% resource_link "3737adcc-5a10-4b87-97db-580537584330" "Beyond ‘Dragon in the Bush’: The Study of China-Africa Relations" %}}.” *African Affairs* 107, Issue 426 (2008): 45–61.
 
-Mohan, Giles, and Ben Lampert. “[Negotiating China: Reinserting African Agency into China–Africa Relations](https://academic.oup.com/afraf/article/112/446/92/10208).” *African Affairs* 112, Issue 446 (2013): 92–110.
+Mohan, Giles, and Ben Lampert. “{{% resource_link "4588552f-975d-4fc6-904b-59de1d2221eb" "Negotiating China: Reinserting African Agency into China–Africa Relations" %}}.” *African Affairs* 112, Issue 446 (2013): 92–110.
 
 {{< tdclose >}}{{< trclose >}}{{< tropen >}}{{< tdopen colspan="3" >}}
 **Part VIII: The Afterlives of 21H.165: Modern African History**
